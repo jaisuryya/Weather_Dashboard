@@ -1,0 +1,287 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1.1rem;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    width: 320px;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #43a047;
+}
+
+/* Cards */
+.current-weather,
+.forecast-section {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Current Weather */
+.current-weather-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.location {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.date {
+    color: gray;
+}
+
+.current-main {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.weather-icon {
+    font-size: 5rem;
+}
+
+.temperature {
+    font-size: 4rem;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 1.2rem;
+    color: gray;
+}
+
+/* Details */
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+    gap: 15px;
+}
+
+.detail-item {
+    background: #f2f4ff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.label {
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.value {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* Forecast */
+.forecast-section h2 {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.hourly-forecast {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.hourly-item {
+    min-width: 110px;
+    background: #f5f5f5;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.daily-forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px,1fr));
+    gap: 15px;
+}
+
+.daily-item {
+    background: #eef5ff;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Loading */
+.loading {
+    text-align: center;
+    color: white;
+    font-size: 1.4rem;
+}
+
+/* Error */
+.error {
+    background: #f44336;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+#historyList {
+    margin-top: 15px;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f7f7;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.history-item:hover {
+    background: #ececec;
+}
+
+.history-city {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.history-time {
+    color: gray;
+    font-size: 14px;
+}
+
+.history-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-size: 14px;
+}
+
+.edit-btn {
+    background: #2196F3;
+}
+
+.edit-btn:hover {
+    background: #1976D2;
+}
+
+.delete-btn {
+    background: #f44336;
+}
+
+.delete-btn:hover {
+    background: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .current-main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .history-item {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .history-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
